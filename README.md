@@ -16,7 +16,7 @@ I think I’m drawn to unusual solutions because I’ve taken a pretty unorthodo
     <td width="50%" valign="top">
       <a href="https://www.alkal.me/playground/fev"><img src="assets/fev-preview.jpg" alt="See how Fev fills an Excel column with expense categories such as Travel and Meals."></a>
       <h3><a href="https://www.alkal.me/playground/fev">Fev</a></h3>
-      <p>In consulting, I saw how much time went into labeling rows before the analysis could even start. I built Fev so you can categorize rows, flag exceptions, or estimate probabilities with AI formulas you fill down in Excel.</p>
+      <p>I wanted to spend less time labeling rows and more time figuring out what the data was telling me. I built Fev so you can categorize rows, flag exceptions, or estimate probabilities with AI formulas you fill down in Excel.</p>
     </td>
   </tr>
 </table>
