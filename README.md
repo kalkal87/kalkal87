@@ -44,4 +44,4 @@ I think I’m drawn to unusual solutions because I’ve taken a pretty unorthodo
 
 ## Let’s connect
 
-I’d love to hear what you think if you try one of my projects. If you’d like to connect, talk about an opportunity or collaboration, or learn more about something I’ve built, reach out on LinkedIn. [linkedin.com/in/ali-fathollahi](https://www.linkedin.com/in/ali-fathollahi/)
+I’d love to hear what you think if you try one of my projects. If you’d like to connect, talk about an opportunity or collaboration, or learn more about something I’ve built, [reach out on LinkedIn](https://www.linkedin.com/in/ali-fathollahi/).
