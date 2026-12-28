@@ -27,7 +27,7 @@ I’m drawn to problems that sit at the intersection of technology, design, and 
       <a href="https://github.com/kalkal87/rootBoard"><img src="assets/rootboard-preview.jpg" width="144" alt="Explore the rootBoard whiteboard."></a>
     </td>
     <td valign="middle">
-      <strong>rootBoard</strong> · <a href="https://github.com/kalkal87/rootBoard">View source →</a><br>
+      <strong>rootBoard</strong> · <a href="https://github.com/kalkal87/rootBoard">View project →</a><br>
       Turn a messy meeting transcript into an editable whiteboard of possible root causes, with evidence from the conversation for each one.
     </td>
   </tr>
@@ -36,7 +36,7 @@ I’m drawn to problems that sit at the intersection of technology, design, and 
       <a href="https://github.com/kalkal87/meowsage"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/meowsage-preview.jpg"><img src="assets/meowsage-preview.gif" width="144" alt="Watch the MeowSage desktop cat in action."></picture></a>
     </td>
     <td valign="middle">
-      <strong>MeowSage</strong> · <a href="https://github.com/kalkal87/meowsage">View source →</a><br>
+      <strong>MeowSage</strong> · <a href="https://github.com/kalkal87/meowsage">View project →</a><br>
       A pixel cat that lives on your desktop. It naps when Claude Code or Codex is quiet and gets the zoomies when things get busy.
     </td>
   </tr>
